@@ -18,6 +18,7 @@ Plan safer daily routines based on pollution levels.
 Discover affordable indoor air quality improvements.
 Explore sustainable commuting and lifestyle alternatives.
 Understand the estimated environmental impact of their choices.
+
 ✨ Core Features
 Smart Air Quality Dashboard
 AI-Powered Personal Air Assistant
@@ -26,6 +27,7 @@ Indoor Air Quality Advisor
 Sustainable Alternatives Advisor
 Environmental Impact Calculator
 Community Sustainability Tracker
+
 🤖 Generative AI Integration
 Generative AI powers personalized recommendations, conversational assistance and explanations tailored to users' locations and lifestyles.
 
@@ -37,6 +39,7 @@ Pandas
 NumPy
 Plotly
 Air quality data APIs
+
 🎯 Project Objective
 To make air quality information understandable and actionable while encouraging healthier routines, responsible consumption and sustainable urban communities.
 
