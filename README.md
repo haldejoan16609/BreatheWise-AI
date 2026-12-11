@@ -1,8 +1,10 @@
 BreatheWise AI 🌱
+
 Breathe Better. Live Smarter. Build Greener Communities.
 BreatheWise AI is a Generative AI-powered urban air quality assistant designed to help families and communities make informed decisions during severe winter smog and urban air pollution.
 
 📘 BreatheWise AI – Project Overview & Documentation
+
 🌍 Problem Statement
 Urban air pollution affects everyday activities, health and quality of life. People often receive air quality readings but lack practical, personalized guidance on how to reduce exposure and adopt lower-emission lifestyles.
 
